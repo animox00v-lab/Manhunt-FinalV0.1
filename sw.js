@@ -1,5 +1,5 @@
 // Netz zuerst, Zwischenspeicher nur ohne Netz: Updates kommen sofort an.
-const CACHE = 'mh-5';
+const CACHE = 'mh-6';
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'])));
